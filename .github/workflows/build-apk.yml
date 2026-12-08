@@ -47,7 +47,7 @@ jobs:
         if: success()
         uses: softprops/action-gh-release@v2
         with:
-          tag: v1.0.0
+          tag_name: v1.0.0
           name: SHADOW PANEL V99 v1.0.0
           body: "Debug APK built from the Google AI Studio project."
           files: out/ShadowPanelV99.apk
