@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shadow Panel V99</string>
+    <string name="overlay_channel_name">Floating Panel Service</string>
+    <string name="overlay_channel_desc">Keeps the Shadow Panel V99 floating reference panel active over other apps.</string>
+    <string name="overlay_notif_title">Shadow Panel V99 Active</string>
+    <string name="overlay_notif_body">Tap to open dashboard or use actions to manage the floating panel.</string>
+    <string name="overlay_notif_stop">Stop Panel</string>
+    <string name="overlay_notif_open">Open App</string>
+</resources>

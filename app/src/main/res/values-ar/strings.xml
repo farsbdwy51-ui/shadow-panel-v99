@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shadow Panel V99</string>
+    <string name="overlay_channel_name">خدمة اللوحة العائمة</string>
+    <string name="overlay_channel_desc">تحافظ على تشغيل اللوحة المرجعية العائمة Shadow Panel V99 فوق التطبيقات.</string>
+    <string name="overlay_notif_title">Shadow Panel V99 قيد التشغيل</string>
+    <string name="overlay_notif_body">اضغط لفتح لوحة التحكم أو استخدم الأزرار لإدارة اللوحة العائمة.</string>
+    <string name="overlay_notif_stop">إيقاف اللوحة</string>
+    <string name="overlay_notif_open">فتح التطبيق</string>
+</resources>
